@@ -22,9 +22,9 @@ jobs:
 
       - name: Install Quarto
         uses: quarto-dev/quarto-actions/setup@v2
-        with:
-          env:
+        env:
             GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
           # To install LaTeX to build PDF book
           tinytex: true
           # uncomment below and fill to pin a version
