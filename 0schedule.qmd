@@ -1,3 +1,5 @@
 **Schedule of experimental tasks**
 
-Because of the nature of microbiology (cultures require incubation and take time to grow), many of your experiments will take place across more than one laboratory session (Figure 1). It is therefore essential that you keep careful track of all experimental tasks: e.g., carefully labelling your cultures and taking care to read all the relevant sections of the lab manual. 
+Because of the nature of microbiology (cultures require incubation and take time to grow), many of your experiments will take place across more than one laboratory session (@fig-schedule). It is therefore essential that you keep careful track of all experimental tasks: e.g., carefully labelling your cultures and taking care to read all the relevant sections of the lab manual. 
+
+![Overview of the BM327 microbiology S2 schedule of experiments](images/327S2schedule.png){#fig-schedule}
